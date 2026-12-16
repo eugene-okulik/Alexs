@@ -5,7 +5,7 @@ bonus = random.choice([False, True])
 rand_bonus = random.randrange(1, 1000)
 total_salary = salary + rand_bonus
 
-if bonus == True:
+if bonus:
     total_salary = salary + rand_bonus
 else:
     total_salary = salary

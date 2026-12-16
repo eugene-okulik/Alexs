@@ -7,6 +7,7 @@ def fibonacci():
         a = b
         b = c
 
+
 fib = fibonacci()
 
 for i in range(1, 100001):
@@ -14,9 +15,3 @@ for i in range(1, 100001):
 
     if i in (5, 200, 1000, 100000):
         print(f'{i}-е число Фибоначчи: {number}')
-
-
-
-
-
-
