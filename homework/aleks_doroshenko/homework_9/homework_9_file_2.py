@@ -7,4 +7,4 @@ new_temperatures = list(filter(lambda i: i > 28, temperatures))
 
 print(max(new_temperatures))
 print(min(new_temperatures))
-print(sum(new_temperatures)/len(new_temperatures))
+print(sum(new_temperatures) / len(new_temperatures))
