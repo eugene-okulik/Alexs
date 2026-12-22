@@ -1,9 +1,10 @@
-#def calc(first, second, operation):
+# def calc(first, second, operation):
 #    if operation == '+':
 #        return first + second
 #    elif .....
 first = float(input())
 second = float(input())
+
 
 def choice_operation(func):
     def wrapper(first, second, operation=None):
@@ -18,6 +19,7 @@ def choice_operation(func):
         return func(first, second, operation)
     return wrapper
 
+
 @choice_operation
 def calc(first, second, operation):
     if operation == '+':
@@ -28,5 +30,6 @@ def calc(first, second, operation):
         return first / second
     elif operation == '*':
         return first * second
+
 
 print(calc(first, second))

@@ -1,9 +1,9 @@
-#@repeat_me
-#def example(text):
+# @repeat_me
+# def example(text):
 #    print(text)
 
 
-#example('print me', count=2)
+# example('print me', count=2)
 
 
 def repeat_me(func):
@@ -13,8 +13,10 @@ def repeat_me(func):
             func(*args, **kwargs)
     return wrapper
 
+
 @repeat_me
 def example(text):
     print(text)
+
 
 example("Hello World", count=2)
