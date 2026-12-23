@@ -58,6 +58,7 @@ class SchoolBook(Book):
                 f'предмет: {self.subject}, класс: {self.school_class}, зарезервирована'
             )
 
+
 school_book1 = SchoolBook(
     title='Алгебра', author='Иванов', count_pages='200', isbn='123678', subject='Математика',
     school_class=9, has_task=True
